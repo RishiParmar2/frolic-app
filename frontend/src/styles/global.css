@@ -1,0 +1,387 @@
+/* src/styles/global.css - Custom theme for Frolic */
+
+/* ---- Custom Color Variables ---- */
+:root {
+  --frolic-dark: #0a0f1e;
+  --frolic-card: #111827;
+  --frolic-border: #1e2a3a;
+  --frolic-teal: #0d9488;
+  --frolic-teal-light: #14b8a6;
+  --frolic-amber: #f59e0b;
+  --frolic-text: #e2e8f0;
+  --frolic-muted: #94a3b8;
+  --frolic-danger: #ef4444;
+  --frolic-success: #10b981;
+}
+
+/* ---- Base Styles ---- */
+body {
+  background-color: var(--frolic-dark);
+  color: var(--frolic-text);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6, .brand-font {
+  font-family: 'Syne', sans-serif;
+  letter-spacing: -0.02em;
+}
+
+/* ---- Navbar ---- */
+.frolic-navbar {
+  background-color: var(--frolic-card);
+  border-bottom: 1px solid var(--frolic-border);
+  padding: 14px 0;
+}
+
+.frolic-navbar .navbar-brand {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 1.5rem;
+  color: var(--frolic-teal-light) !important;
+  letter-spacing: -0.03em;
+}
+
+.frolic-navbar .nav-link {
+  color: var(--frolic-muted) !important;
+  font-weight: 500;
+  font-size: 0.9rem;
+  padding: 6px 14px !important;
+  border-radius: 6px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.frolic-navbar .nav-link:hover,
+.frolic-navbar .nav-link.active {
+  color: var(--frolic-text) !important;
+  background-color: rgba(13, 148, 136, 0.15);
+}
+
+/* ---- Cards ---- */
+.frolic-card {
+  background-color: var(--frolic-card);
+  border: 1px solid var(--frolic-border);
+  border-radius: 12px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.frolic-card:hover {
+  border-color: var(--frolic-teal);
+  box-shadow: 0 0 0 1px var(--frolic-teal), 0 4px 24px rgba(13, 148, 136, 0.12);
+}
+
+/* ---- Buttons ---- */
+.btn-frolic {
+  background-color: var(--frolic-teal);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-family: 'Syne', sans-serif;
+  font-weight: 600;
+  font-size: 0.88rem;
+  padding: 10px 22px;
+  letter-spacing: 0.02em;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.btn-frolic:hover {
+  background-color: var(--frolic-teal-light);
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+.btn-frolic-outline {
+  background: transparent;
+  color: var(--frolic-teal-light);
+  border: 1px solid var(--frolic-teal);
+  border-radius: 8px;
+  font-family: 'Syne', sans-serif;
+  font-weight: 600;
+  font-size: 0.88rem;
+  padding: 9px 20px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.btn-frolic-outline:hover {
+  background-color: var(--frolic-teal);
+  color: #fff;
+}
+
+.btn-frolic-danger {
+  background-color: transparent;
+  color: var(--frolic-danger);
+  border: 1px solid var(--frolic-danger);
+  border-radius: 8px;
+  font-size: 0.85rem;
+  padding: 6px 14px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.btn-frolic-danger:hover {
+  background-color: var(--frolic-danger);
+  color: #fff;
+}
+
+/* ---- Forms ---- */
+.frolic-input {
+  background-color: #0d1424 !important;
+  border: 1px solid var(--frolic-border) !important;
+  color: var(--frolic-text) !important;
+  border-radius: 8px !important;
+  padding: 10px 14px !important;
+  font-family: 'DM Sans', sans-serif !important;
+  transition: border-color 0.2s !important;
+}
+
+.frolic-input:focus {
+  border-color: var(--frolic-teal) !important;
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.18) !important;
+  outline: none !important;
+}
+
+.frolic-input::placeholder {
+  color: #475569 !important;
+}
+
+.frolic-label {
+  color: var(--frolic-muted);
+  font-size: 0.82rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 6px;
+}
+
+/* ---- Tables ---- */
+.frolic-table {
+  color: var(--frolic-text) !important;
+  border-color: var(--frolic-border) !important;
+}
+
+.frolic-table thead th {
+  background-color: #0d1424 !important;
+  color: var(--frolic-muted) !important;
+  font-family: 'Syne', sans-serif;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border-color: var(--frolic-border) !important;
+  padding: 14px 16px !important;
+}
+
+.frolic-table tbody tr {
+  border-color: var(--frolic-border) !important;
+  transition: background 0.15s;
+}
+
+.frolic-table tbody tr:hover {
+  background-color: rgba(13, 148, 136, 0.06) !important;
+}
+
+.frolic-table tbody td {
+  padding: 13px 16px !important;
+  vertical-align: middle;
+  border-color: var(--frolic-border) !important;
+}
+
+/* ---- Page Header ---- */
+.page-header {
+  padding: 36px 0 24px;
+  border-bottom: 1px solid var(--frolic-border);
+  margin-bottom: 32px;
+}
+
+.page-header h2 {
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: var(--frolic-text);
+  margin: 0;
+}
+
+.page-header p {
+  color: var(--frolic-muted);
+  margin: 6px 0 0;
+  font-size: 0.9rem;
+}
+
+/* ---- Stat Cards on Dashboard ---- */
+.stat-card {
+  background: var(--frolic-card);
+  border: 1px solid var(--frolic-border);
+  border-radius: 12px;
+  padding: 24px;
+  position: relative;
+  overflow: hidden;
+}
+
+.stat-card .stat-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  margin-bottom: 16px;
+}
+
+.stat-card .stat-number {
+  font-family: 'Syne', sans-serif;
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: var(--frolic-text);
+  line-height: 1;
+}
+
+.stat-card .stat-label {
+  color: var(--frolic-muted);
+  font-size: 0.83rem;
+  margin-top: 6px;
+}
+
+/* ---- Badge styles ---- */
+.badge-teal {
+  background-color: rgba(13, 148, 136, 0.18);
+  color: var(--frolic-teal-light);
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+.badge-amber {
+  background-color: rgba(245, 158, 11, 0.18);
+  color: var(--frolic-amber);
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+.badge-success {
+  background-color: rgba(16, 185, 129, 0.18);
+  color: var(--frolic-success);
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+/* ---- Alert box ---- */
+.frolic-alert {
+  border-radius: 8px;
+  font-size: 0.88rem;
+  padding: 12px 16px;
+  border: none;
+}
+
+.frolic-alert-error {
+  background-color: rgba(239, 68, 68, 0.12);
+  color: #fca5a5;
+}
+
+.frolic-alert-success {
+  background-color: rgba(16, 185, 129, 0.12);
+  color: #6ee7b7;
+}
+
+/* ---- Modal ---- */
+.frolic-modal .modal-content {
+  background-color: var(--frolic-card);
+  border: 1px solid var(--frolic-border);
+  border-radius: 14px;
+  color: var(--frolic-text);
+}
+
+.frolic-modal .modal-header {
+  border-bottom: 1px solid var(--frolic-border);
+  padding: 20px 24px;
+}
+
+.frolic-modal .modal-header .modal-title {
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.frolic-modal .modal-footer {
+  border-top: 1px solid var(--frolic-border);
+  padding: 16px 24px;
+}
+
+.frolic-modal .btn-close {
+  filter: invert(1);
+}
+
+/* ---- Section divider ---- */
+.section-divider {
+  border-color: var(--frolic-border);
+  opacity: 1;
+  margin: 28px 0;
+}
+
+/* ---- Winner Cards ---- */
+.winner-card {
+  border-radius: 14px;
+  padding: 28px 20px;
+  text-align: center;
+  border: 1px solid var(--frolic-border);
+}
+
+.winner-card.gold {
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.1), rgba(245, 158, 11, 0.04));
+  border-color: rgba(245, 158, 11, 0.35);
+}
+
+.winner-card.silver {
+  background: linear-gradient(135deg, rgba(148, 163, 184, 0.1), rgba(148, 163, 184, 0.04));
+  border-color: rgba(148, 163, 184, 0.35);
+}
+
+.winner-card.bronze {
+  background: linear-gradient(135deg, rgba(180, 83, 9, 0.1), rgba(180, 83, 9, 0.04));
+  border-color: rgba(180, 83, 9, 0.35);
+}
+
+.winner-rank {
+  font-family: 'Syne', sans-serif;
+  font-size: 2.8rem;
+  font-weight: 800;
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+/* ---- Scrollbar ---- */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--frolic-dark); }
+::-webkit-scrollbar-thumb { background: var(--frolic-border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--frolic-teal); }
+
+/* ---- Loading spinner ---- */
+.frolic-spinner {
+  width: 36px;
+  height: 36px;
+  border: 3px solid var(--frolic-border);
+  border-top-color: var(--frolic-teal);
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ---- Event detail page ---- */
+.event-detail-header {
+  background: linear-gradient(135deg, var(--frolic-card), #0d1a2e);
+  border: 1px solid var(--frolic-border);
+  border-radius: 14px;
+  padding: 32px;
+}
+
+/* ---- Responsive tweaks ---- */
+@media (max-width: 768px) {
+  .page-header h2 { font-size: 1.5rem; }
+  .stat-card .stat-number { font-size: 1.8rem; }
+}
